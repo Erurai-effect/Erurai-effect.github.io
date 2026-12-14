@@ -23,3 +23,23 @@ p {
     color: #aeb8d8;
     letter-spacing: 0.2em;
 }
+.welcome-message {
+    opacity: 0;
+    clip-path: inset(0 100% 0 0);
+}
+
+.welcome-message.show {
+    animation: revealText 3s ease forwards;
+}
+
+@keyframes revealText {
+    from {
+        opacity: 0;
+        clip-path: inset(0 100% 0 0);
+    }
+
+    to {
+        opacity: 1;
+        clip-path: inset(0 0 0 0);
+    }
+}
