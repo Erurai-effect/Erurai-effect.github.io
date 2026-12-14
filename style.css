@@ -1,0 +1,25 @@
+body {
+    margin: 0;
+    background: #080b1c;
+    color: #ffffff;
+    font-family: serif;
+}
+
+main {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    font-size: 32px;
+    letter-spacing: 0.15em;
+    font-weight: normal;
+}
+
+p {
+    color: #aeb8d8;
+    letter-spacing: 0.2em;
+}
