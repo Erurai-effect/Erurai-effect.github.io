@@ -53,17 +53,20 @@ p {
 .character {
     position: absolute;
     bottom: 0;
-    right: 8%;
+    left: 50%;
+    transform: translateX(-50%);
 
     height: 85vh;
     width: auto;
-
     object-fit: contain;
-    opacity: 0;
 
+    opacity: 0;
     transition: opacity 2s ease;
 }
 
+.character.show {
+    opacity: 1;
+}
 /* 立ち絵を表示 */
 .character.show {
     opacity: 1;
