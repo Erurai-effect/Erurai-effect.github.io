@@ -76,14 +76,6 @@ p {
     animation: fadeOut 1.5s ease forwards;
 }
 
-<div class="speech-bubble">
-    <p>
-    　　「この宇宙に迷い込んでいただき、ありがとうございます。<br>
-        案内人をしております、創造神です。驚かれる必要はございません。ただの神ですから。<br>
-        ではどうぞ、ごゆるりとお楽しみください。」
-    </p>
-</div>
-
 @keyframes fadeOut {
     from {
         opacity: 1;
