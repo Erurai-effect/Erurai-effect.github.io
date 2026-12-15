@@ -1,6 +1,12 @@
 body {
     margin: 0;
     background: #080b1c;
+    background-image: url("background.png.PNG");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
     color: #ffffff;
     font-family: serif;
 }
@@ -42,4 +48,23 @@ p {
         opacity: 1;
         clip-path: inset(0 0 0 0);
     }
+}
+/* 立ち絵 */
+.character {
+    position: absolute;
+    bottom: 0;
+    right: 8%;
+
+    height: 85vh;
+    width: auto;
+
+    object-fit: contain;
+    opacity: 0;
+
+    transition: opacity 2s ease;
+}
+
+/* 立ち絵を表示 */
+.character.show {
+    opacity: 1;
 }
