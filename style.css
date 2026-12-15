@@ -107,9 +107,11 @@
 
 /* 惑星画像 */
 
+/* 惑星画像 */
+
 .planet-image {
-    width: 220px;
-    height: 220px;
+    width: 150px;
+    height: 150px;
 
     display: flex;
     align-items: center;
@@ -128,6 +130,10 @@
     transition: 0.5s;
 }
 
+.portal-card:hover .planet-image img {
+    transform: scale(1.08);
+    filter: drop-shadow(0 0 15px rgba(120, 180, 255, 0.7));
+}
 /* ホバー演出 */
 
 .portal-card:hover .planet-image img {
