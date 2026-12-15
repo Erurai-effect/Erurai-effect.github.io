@@ -16,3 +16,8 @@ window.addEventListener("load", () => {
         welcome.classList.add("hide");
     }, 5000);
 });
+const speech = document.getElementById("speech-bubble");
+
+setTimeout(() => {
+    speech.classList.add("show");
+}, 5000);
