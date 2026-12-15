@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -9,33 +10,19 @@
 </head>
 
 <body>
-<script>
-    window.addEventListener("load", () => {
-        const welcome = document.querySelector(".welcome-message");
-        const character = document.getElementById("character");
+    <main>
+        <h1 class="welcome-message">
+            「ようこそ、人間の皆さま。」
+        </h1>
 
-        // 文字を表示
-        welcome.classList.add("show");
+        <img
+            src="tachi-e.png.PNG"
+            class="character"
+            id="character"
+            alt="キャラクターの立ち絵"
+        >
+    </main>
 
-        // 3秒後に立ち絵を表示
-        setTimeout(() => {
-            character.classList.add("show");
-        }, 3000);
-    });
-</script>
-  <main>
-    <h1 class="welcome-message">
-        「ようこそ、人間の皆さま。」
-    </h1>
-
-    <img
-        src="tachi-e.png.PNG"
-        class="character"
-        id="character"
-        alt="キャラクターの立ち絵"
-    >
-</main>
-</main>
     <script src="script.js"></script>
 </body>
 </html>
