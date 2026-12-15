@@ -76,6 +76,14 @@ p {
     animation: fadeOut 1.5s ease forwards;
 }
 
+<div class="speech-bubble">
+    <p>
+    　　「この宇宙に迷い込んでいただき、ありがとうございます。<br>
+        案内人をしております、創造神です。驚かれる必要はございません。ただの神ですから。<br>
+        ではどうぞ、ごゆるりとお楽しみください。」
+    </p>
+</div>
+
 @keyframes fadeOut {
     from {
         opacity: 1;
@@ -84,4 +92,41 @@ p {
     to {
         opacity: 0;
     }
+}
+
+.speech-bubble {
+    position: absolute;
+
+    /* 吹き出しの位置 */
+    top: 35%;
+    right: 8%;
+
+    /* 大きさ */
+    width: 320px;
+    padding: 25px;
+
+    /* 半透明の紙のような背景 */
+    background: rgba(15, 25, 50, 0.55);
+
+    /* 細い枠線 */
+    border: 1px solid rgba(190, 215, 255, 0.45);
+
+    /* 角を少し丸く */
+    border-radius: 4px;
+
+    /* 文字 */
+    color: #e8efff;
+    font-size: 15px;
+    line-height: 2.2;
+    letter-spacing: 0.08em;
+
+    /* ぼかし */
+    backdrop-filter: blur(8px);
+
+    /* 影 */
+    box-shadow: 0 0 25px rgba(100, 150, 255, 0.12);
+}
+
+.speech-bubble p {
+    margin: 0;
 }
