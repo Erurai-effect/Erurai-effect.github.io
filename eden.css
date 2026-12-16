@@ -87,3 +87,105 @@ main h2 {
         grid-template-columns: 1fr;
     }
 }
+
+/* =========================
+   SERIES：シリーズ一覧
+========================= */
+
+.series-section {
+    width: 90%;
+    max-width: 1100px;
+    margin: 100px auto 80px;
+    padding: 40px 0;
+}
+
+/* 見出し */
+.series-section .section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.series-section .section-subtitle {
+    display: block;
+    color: #9eb9e8;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+}
+
+.series-section .section-title h2 {
+    color: #e5eaff;
+    font-size: 28px;
+    letter-spacing: 5px;
+    margin: 10px 0;
+}
+
+.series-section .section-title p {
+    color: #aab7d1;
+    font-size: 13px;
+}
+
+/* シリーズカード */
+.series-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.series-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 30px;
+    text-decoration: none;
+    color: #e5eaff;
+
+    background: rgba(25, 39, 68, 0.65);
+    border: 1px solid rgba(160, 190, 240, 0.3);
+    border-radius: 15px;
+
+    transition: 0.3s ease;
+}
+
+.series-card:hover {
+    transform: translateY(-5px);
+    border-color: #b8d5ff;
+    background: rgba(45, 65, 105, 0.75);
+}
+
+/* アイコン */
+.series-icon {
+    font-size: 35px;
+    color: #b8d5ff;
+}
+
+/* テキスト */
+.series-info h3 {
+    font-size: 19px;
+    margin: 0 0 10px;
+}
+
+.series-info p {
+    font-size: 12px;
+    color: #b5c3dc;
+    line-height: 1.8;
+}
+
+.series-info span {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #9eb9e8;
+}
+
+/* スマホ対応 */
+@media (max-width: 650px) {
+    .series-list {
+        grid-template-columns: 1fr;
+    }
+
+    .series-card {
+        padding: 22px;
+    }
+}
